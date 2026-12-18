@@ -3460,3 +3460,13 @@ export default function App() {
     </div>
   );
 }
+if (document.visibilityState !== 'visible') return;
+const lastRequestedMatchRef = React.useRef<string | null>(null);
+
+useEffect(() => {
+  if (!selectedMatchId) return;
+  if (lastRequestedMatchRef.current === selectedMatchId) return;
+  lastRequestedMatchRef.current = selectedMatchId;
+  loadFullMatchReport(selectedMatchId, false);
+}, [selectedMatchId, loadFullMatchReport]);
+
