@@ -1,4 +1,3 @@
-
 {
   "id": "/",
   "name": "SurePredict",
@@ -26,11 +25,3 @@
     }
   ]
 }
-"screenshots": [
-  {
-    "src": "/screenshot-mobile.png",
-    "sizes": "540x720",
-    "type": "image/png",
-    "form_factor": "narrow"
-  }
-]
