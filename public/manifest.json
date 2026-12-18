@@ -1,3 +1,4 @@
+
 {
   "id": "/",
   "name": "SurePredict",
@@ -8,7 +9,7 @@
   "display": "standalone",
   "orientation": "any",
   "dir": "ltr",
-  "background_color": "#ffffff",
+  "background_color": "#0b132b",
   "theme_color": "#1d4ed8",
   "icons": [
     {
@@ -25,3 +26,11 @@
     }
   ]
 }
+"screenshots": [
+  {
+    "src": "/screenshot-mobile.png",
+    "sizes": "540x720",
+    "type": "image/png",
+    "form_factor": "narrow"
+  }
+]
